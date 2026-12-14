@@ -1,0 +1,19 @@
+-----BEGIN PGP SIGNATURE-----
+Comment: This signature is for the .tar version of the archive
+Comment: git archive --format tar --prefix=linux-6.12.122/ v6.12.122
+Comment: git version 2.56.1
+
+iQIzBAABCgAdFiEEZH8oZUiU471FcZm+ONu9yGCSaT4FAmsfwdIACgkQONu9yGCS
+aT6ntBAAxUlqoon8GiA7CBcTz40PHJxKJQFEpFiHp7D9LbPLcTMXmuuUSrlkoR3A
+qP9AVfR6fApabs0zRLn7RJ1I7izzIvUISppJKXfcDGjY/k6kx7xWcmp2HFlv4vyU
+nMG+H3HvJX/kmHOKFVsUqqt5qiyF4cGkwRXm8YxEg2oTPNwmRq46QGtveXx/b3ra
+/05HUbtfqWdU9LgIh4d3uhokUdmXTR4+QR+Mcsn+Xy9eWPT5JXmqpxmMwy6LtQmw
+ohbAAuTAwHbQJRD5sMet5apAzwahkq73JCdHCtwg8YwzfrejSwkQWy2RgZkZDbs1
+aIbys6oJDI8xVXKBcWWMcTZB+QsdX6YJsftYwAAW+95TKwrIbK2tegRNePye5nmM
+fNIi3MG+sk2/FjcqqGnM0Wy75ttPWpYrYhBc9E6rdW1+ZVJ7EqAWI1k7EueEEmh6
+3rzhkNKkXrOBv2rh9kKBd4kYwiE6OUAZjP/qzB/SdrKp5rGkn3HAqlN7XEmDC5vs
+I+B9Fj3pR5LnpVGRsNmtznqXip9sUF/nIzjf46+kfT/y7ULR7FlJACssrXsVGTfe
+MiqnWIUoMfpBB+N32VqUj8NQGCgDoFY7iB0iexzDBMQ9UhXq7nfLJJmlCUEH74SS
+S0IFTCJ+lDAqyOA1zsHGUVZ89Z2sePOxFUHLVjYgW5w1vs8EckE=
+=wsIy
+-----END PGP SIGNATURE-----
